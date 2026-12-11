@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browse | Student Marketplace</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="bar">
+  <div class="logo">🛍️ Campus Marketplace</div>
+  <nav>
+    <a href="index.html" class="active">Browse</a>
+    <a href="sell.html">Sell</a>
+    <a href="wishlist.html">❤ Wishlist<span class="badge" id="badge">0</span></a>
+  </nav></div></header>
+<main>
+<div class="hero"><h1>Buy and sell on campus</h1><p>Find great deals from fellow students - or sell what you no longer need.</p></div>
+<div class="chips" id="chips"></div>
+<div class="tools"><input id="search" type="search" placeholder="🔍 Search items">
+<select id="maxPrice"><option value="">Any price</option><option value="1000">Up to KES 1,000</option><option value="5000">Up to KES 5,000</option><option value="10000">Up to KES 10,000</option><option value="50000">Up to KES 50,000</option></select>
+<select id="sort"><option value="">Sort: newest</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div>
+<p class="sub"><b id="count">0</b> items found</p>
+<section class="grid" id="grid"></section>
+<p style="text-align:center;margin-top:1rem"><button class="btn main" id="more" style="display:none">Load more items</button></p>
+</main>
+<footer>ICB 3215 Group 8 &copy; 2026 - Student Marketplace (Buy &amp; Sell)</footer>
+<script src="js/common.js"></script>
+<script src="js/browse.js"></script>
+</body>
+</html>
