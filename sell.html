@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sell | Student Marketplace</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="bar">
+  <div class="logo">🛍️ Campus Marketplace</div>
+  <nav>
+    <a href="index.html">Browse</a>
+    <a href="sell.html" class="active">Sell</a>
+    <a href="wishlist.html">❤ Wishlist<span class="badge" id="badge">0</span></a>
+  </nav></div></header>
+<main>
+<h1>Post an item for sale</h1><p class="sub">Your listing is saved in this browser and appears on the marketplace.</p>
+<form id="sellForm" novalidate>
+<label for="title">Item name</label><input id="title" name="title"><div class="error" id="err-title"></div>
+<label for="category">Category</label><select id="category" name="category"><option value="">-- choose --</option><option>Electronics</option><option>Books</option><option>Furniture</option><option>Clothing</option><option>Home</option><option>Sports</option><option>Other</option></select><div class="error" id="err-category"></div>
+<label for="price">Price (KES)</label><input id="price" name="price" type="number" min="1"><div class="error" id="err-price"></div>
+<label for="condition">Condition</label><select id="condition" name="condition"><option value="">-- choose --</option><option>New</option><option>Used - Good</option><option>Used - Fair</option></select><div class="error" id="err-condition"></div>
+<label for="seller">Your name</label><input id="seller" name="seller"><div class="error" id="err-seller"></div>
+<label for="phone">Phone number</label><input id="phone" name="phone" placeholder="0712345678"><div class="error" id="err-phone"></div>
+<label for="desc">Description</label><textarea id="desc" name="desc" rows="3"></textarea><div class="error" id="err-desc"></div>
+<button class="btn main" type="submit" style="margin-top:1rem;width:100%">Post item</button></form><div id="msg"></div>
+</main>
+<footer>ICB 3215 Group 8 &copy; 2026 - Student Marketplace (Buy &amp; Sell)</footer>
+<script src="js/common.js"></script>
+<script src="js/sell.js"></script>
+</body>
+</html>
